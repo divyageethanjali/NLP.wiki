@@ -4,8 +4,8 @@
 
 **1.  Why we use stopwords? Why stopwords are not necessary for NLP frequency distribution.**
 
-        - Stop words are a group of words that are commonly used in a language.
-        - Stop words are frequently used in Text Mining and Natural Language Processing (NLP) to eliminate words that are so widely used that they contain very little useful information.
+ - Stop words are a group of words that are commonly used in a language.
+ - Stop words are frequently used in Text Mining and Natural Language Processing (NLP) to eliminate words that are so widely used that they contain very little useful information.
 
 Stopwords occur more frequently which will affect the result.So, it is better to remove the stopwords and perform frequency distribution.
 
