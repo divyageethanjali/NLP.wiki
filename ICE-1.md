@@ -83,6 +83,7 @@ Stopwords occur more frequently which will affect the result. So, it is better t
         `del freq2[i]`
 
 `plt.title("Frequency Distribution without stopwords")        `
+
 `freq2.plot(10, cumulative = False)   #plotting frequency distribution with stopwords `
 
 # Results -
