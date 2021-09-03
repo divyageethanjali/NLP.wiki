@@ -16,6 +16,7 @@ Stopwords occur more frequently which will affect the result.So, it is better to
 **3.   Can you provide different visualization for frequency distribution? If yes, please perform. If no, why?**
 
 Yes, we can provide different visualization for frequency distribution. Below I have given the example.
+![](https://github.com/divyageethanjali/NLP/blob/main/wiki_images/Capture.PNG)
 
 
 
