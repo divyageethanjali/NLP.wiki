@@ -5,7 +5,7 @@
 
  - Ayyappa Ankishetty
  - Divya Geethanjali Birudharaju
- - Jaya Prakash Redy Gade
+ - Jaya Prakash Reddy Gade
 
 ## Questions
 
