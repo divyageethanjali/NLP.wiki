@@ -86,7 +86,7 @@ freq2.plot(10, cumulative = False)   #plotting frequency distribution with stopw
 
 ## Frequency Distribution with StopWords
 
-![](https://github.com/divyageethanjali/NLP/blob/main/wiki_images/with%20stopeords.PNG)
+![](https://github.com/divyageethanjali/NLP/blob/main/ICE%201%20images/with%20stopeords.PNG)
 
 ## Frequency Distribution without Stopword
 
