@@ -7,7 +7,7 @@
  - Stop words are a group of words that are commonly used in a language.
  - Stop words are frequently used in Text Mining and Natural Language Processing (NLP) to eliminate words that are so widely used that they contain very little useful information.
 
-Stopwords occur more frequently which will affect the result.So, it is better to remove the stopwords and perform frequency distribution.
+Stopwords occur more frequently which will affect the result. So, it is better to remove the stopwords and perform frequency distribution.
 
 **2.   Based on high frequency words what information you can extract from the graph?**
         . The words that appear the most frequently in written text are known as high frequency words.
