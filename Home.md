@@ -1,3 +1,5 @@
+
+***
 **# NLP ICE 1**
 
 **## Questions**
@@ -23,11 +25,17 @@ Stopwords occur more frequently which will affect the result. So, it is better t
 Yes, we can provide different visualization for frequency distribution. Below I have given the example.
 ![](https://github.com/divyageethanjali/NLP/blob/main/wiki_images/Capture.PNG)
 
-`import urllib.request
+`
+import urllib.request
+
 from bs4 import BeautifulSoup
+
 import nltk
+
 from nltk.corpus import stopwords
+
 import matplotlib.pyplot as plt
+
 response = urllib.request.urlopen('https://en.wikipedia.org/wiki/SpaceX')
 html = response.read() 
 soup = BeautifulSoup(html,"html5lib")
@@ -57,7 +65,8 @@ for i in mylst2:
     if(i in freq2):
         del freq2[i]
 plt.title("Frequency Distribution without stopwords")        
-freq2.plot(10, cumulative = False)   #plotting frequency distribution with stopwords`
+freq2.plot(10, cumulative = False)   #plotting frequency distribution with stopwords
+`
 
 # Results -
 
