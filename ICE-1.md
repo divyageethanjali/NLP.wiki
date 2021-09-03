@@ -27,7 +27,7 @@ Stopwords occur more frequently which will affect the result. So, it is better t
 
 ![](https://github.com/divyageethanjali/NLP/blob/main/ICE%201%20images/bar%20graph.PNG)
 
-` `import urllib.request`
+`import urllib.request`
 
 `from bs4 import BeautifulSoup`
 
@@ -83,7 +83,7 @@ Stopwords occur more frequently which will affect the result. So, it is better t
         `del freq2[i]`
 
 `plt.title("Frequency Distribution without stopwords")        `
-`freq2.plot(10, cumulative = False)   #plotting frequency distribution with stopwords ``
+`freq2.plot(10, cumulative = False)   #plotting frequency distribution with stopwords `
 
 # Results -
 
