@@ -1,7 +1,7 @@
 
-# ** NLP ICE 1**
+#  NLP ICE 1
 
-## ** Questions**
+## Questions
 
 ### Team Members 
 Ayyappa Ankishetty
