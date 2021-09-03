@@ -1,13 +1,13 @@
 
 #  NLP ICE 1
 
-## Questions
-
 ### Team Members 
 
  - Ayyappa Ankishetty
  - Divya Geethanjali Birudharaju
  - Jaya Prakash Redy Gade
+
+## Questions
 
 **1.  Why we use stopwords? Why stopwords are not necessary for NLP frequency distribution.**
 
